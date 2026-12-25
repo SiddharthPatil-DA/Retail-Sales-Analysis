@@ -46,3 +46,12 @@ The Power BI dashboard provides an interactive view of sales, profit, orders, an
 **Siddharth Patil**
 
 Aspiring Data Analyst | Python | SQL | Excel | Power BI
+
+
+## Power BI Dashboard Preview
+
+[View Dashboard PDF](Dashboard/Retail_Sales_Analysis_Dashboard.pdf)
+
+You can also download the interactive Power BI file:
+[Download PBIX File](Dashboard/Retail_Sales_Analysis_Dashboard.pbix)
+
