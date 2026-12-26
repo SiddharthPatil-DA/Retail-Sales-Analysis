@@ -50,8 +50,7 @@ Aspiring Data Analyst | Python | SQL | Excel | Power BI
 
 ## Power BI Dashboard Preview
 
-[View Dashboard PDF](./Dashboard/Retail_Sales_Analysis_Dashboard.pdf)
+[View Dashboard PDF](https://github.com/SiddharthPatil-DA/Retail-Sales-Analysis/blob/main/Dashboard/Retail_Sales_Analysis_Dashboard.pdf)
 
-You can also download the interactive Power BI file:
-[Download PBIX File](./Dashboard/Retail_Sales_Analysis_Dashboard.pbix)
+[Download Power BI File](https://github.com/SiddharthPatil-DA/Retail-Sales-Analysis/blob/main/Dashboard/Retail_Sales_Analysis_Dashboard.pbix)
 
